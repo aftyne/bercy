@@ -4,6 +4,7 @@ const express = require("express");
 const { exec } = require("child_process");
 const util = require("util");
 const fs = require("fs").promises;
+const { readFileSync, writeFileSync } = require("fs");
 const path = require("path");
 
 const execAsync = util.promisify(exec);
@@ -36,24 +37,30 @@ app.use(express.static(path.join(__dirname, "../public")));
 
 const IGNORE_FILE_PATH = path.join(process.cwd(), ".bercyignore");
 
+// Path Validation to prevent directory traversal
+function isSafePath(targetPath) {
+  const root = process.cwd();
+  const absolutePath = path.resolve(root, targetPath);
+  return absolutePath.startsWith(root);
+}
+
 // Read ignored files
-async function getIgnoredFiles() {
+function getIgnoredFilesSync() {
   try {
-    const data = await fs.readFile(IGNORE_FILE_PATH, "utf8");
+    const data = readFileSync(IGNORE_FILE_PATH, "utf8");
     return data
       .split("\n")
       .map((line) => line.trim())
       .filter(Boolean);
   } catch (err) {
-    return []; // File doesn't exist yet
+    return [];
   }
 }
 
 // Save ignored files
-async function saveIgnoredFiles(filesArray) {
-  // Deduplicate and filter empty strings
+function saveIgnoredFilesSync(filesArray) {
   const uniqueFiles = [...new Set(filesArray)].filter(Boolean);
-  await fs.writeFile(IGNORE_FILE_PATH, uniqueFiles.join("\n"), "utf8");
+  writeFileSync(IGNORE_FILE_PATH, uniqueFiles.join("\n"), "utf8");
 }
 
 const extractFiles = (jsonString) => {
@@ -105,7 +112,7 @@ app.get("/api/knip", async (req, res) => {
     // We grab error.stdoutand return it as a successful response
     if (error.stdout) {
       const rawPaths = extractFiles(error.stdout);
-      const ignoredPaths = await getIgnoredFiles();
+      const ignoredPaths = await getIgnoredFilesSync();
 
       // Filter out anything that exists in the ignore list
       const unusedFiles = rawPaths.filter((file) => !ignoredPaths.includes(file));
@@ -209,25 +216,34 @@ app.get("/api/meta", async (req, res) => {
 });
 
 // Add files to .bercyignore
-app.post("/api/ignore", async (req, res) => {
+app.post("/api/ignore", (req, res) => {
   const { filePaths } = req.body;
   if (!Array.isArray(filePaths)) return res.status(400).json({ error: "Invalid payload" });
 
-  const currentIgnored = await getIgnoredFiles();
-  await saveIgnoredFiles([...currentIgnored, ...filePaths]);
+  // Sanitize paths
+  const safePaths = filePaths.filter(p => typeof p === 'string' && isSafePath(p));
+  if (safePaths.length === 0) return res.status(400).json({ error: "No valid paths provided." });
+
+  // Read and write synchronously
+  const currentIgnored = getIgnoredFilesSync();
+  saveIgnoredFilesSync([...currentIgnored, ...safePaths]);
 
   res.json({ success: true });
 });
 
 // Remove files from .bercyignore (Restore)
-app.post("/api/unignore", async (req, res) => {
+app.post("/api/unignore", (req, res) => {
   const { filePaths } = req.body;
   if (!Array.isArray(filePaths)) return res.status(400).json({ error: "Invalid payload" });
 
-  const currentIgnored = await getIgnoredFiles();
-  const updatedIgnored = currentIgnored.filter((file) => !filePaths.includes(file));
+  const safePaths = filePaths.filter(p => typeof p === 'string' && isSafePath(p));
+  if (safePaths.length === 0) return res.status(400).json({ error: "No valid paths provided." });
 
-  await saveIgnoredFiles(updatedIgnored);
+  const currentIgnored = getIgnoredFilesSync();
+  const updatedIgnored = currentIgnored.filter(file => !safePaths.includes(file));
+
+  saveIgnoredFilesSync(updatedIgnored);
+
   res.json({ success: true });
 });
 

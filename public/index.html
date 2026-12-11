@@ -3,1173 +3,429 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bercy Dashboard</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <meta name="theme-color" content="#090A0D" />
+    <title>Unused Files | Bercy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "on-primary-container": "#636466",
-              "on-primary-fixed": "#1a1c1d",
-              "border-subtle": "#3F3F46",
-              "surface-variant": "#353434",
-              "on-secondary-fixed": "#1a1b22",
-              "on-surface": "#e5e2e1",
-              "on-primary": "#2f3132",
-              "on-tertiary-fixed-variant": "#4c4543",
-              "on-secondary-container": "#b4b4bd",
-              "primary-container": "#e2e2e3",
-              "on-tertiary-fixed": "#1f1b18",
-              primary: "#ffffff",
-              "inverse-surface": "#e5e2e1",
-              "card-bg": "#27272A",
-              "surface-container-lowest": "#0e0e0e",
-              "success-text": "#34D399",
-              tertiary: "#ffffff",
-              "on-surface-variant": "#c4c7c9",
-              "success-border": "rgba(16, 185, 129, 0.2)",
-              "surface-dim": "#141313",
-              "on-primary-fixed-variant": "#454748",
-              "on-error": "#690005",
-              error: "#ffb4ab",
-              "on-error-container": "#ffdad6",
-              "surface-container-low": "#1c1b1b",
-              "on-tertiary": "#352f2d",
-              "primary-fixed-dim": "#c6c6c7",
-              "destructive-text": "#F87171",
-              "surface-container-highest": "#353434",
-              "error-container": "#93000a",
-              "destructive-border": "rgba(127, 29, 29, 0.5)",
-              "inverse-on-surface": "#313030",
-              "on-tertiary-container": "#6a6360",
-              "app-bg": "#18181B",
-              "tertiary-fixed": "#ebe0dc",
-              "on-secondary": "#2f3037",
-              "tertiary-fixed-dim": "#cec4c1",
-              "tertiary-container": "#ebe0dc",
-              "primary-fixed": "#e2e2e3",
-              "secondary-container": "#45464e",
-              secondary: "#c6c6cf",
-              "success-bg": "rgba(16, 185, 129, 0.1)",
-              surface: "#141313",
-              "inverse-primary": "#5d5e60",
-              "secondary-fixed": "#e2e1eb",
-              "secondary-fixed-dim": "#c6c6cf",
-              background: "#141313",
-              "outline-variant": "#444749",
-              "surface-tint": "#c6c6c7",
-              "surface-container": "#201f1f",
-              "surface-bright": "#3a3939",
-              "code-block-bg": "#09090B",
-              "on-background": "#e5e2e1",
-              "surface-container-high": "#2a2a2a",
-              "on-secondary-fixed-variant": "#45464e",
-              outline: "#8e9193",
-              "item-hover": "rgba(63, 63, 70, 0.4)",
-              "destructive-hover-bg": "rgba(239, 68, 68, 0.1)",
-            },
-            borderRadius: {
-              DEFAULT: "0.25rem",
-              lg: "0.5rem",
-              xl: "0.75rem",
-              full: "9999px",
-            },
-            spacing: {
-              "container-max-width": "896px",
-              "card-padding-x": "1rem",
-              "inline-gap": "0.5rem",
-              "card-padding-y": "0.75rem",
-              "section-gap": "3rem",
-              "item-padding": "1rem",
-            },
-            fontFamily: {
-              "card-header": ["Inter"],
-              "button-text": ["Inter"],
-              "page-title": ["Inter"],
-              metadata: ["Inter"],
-              "file-path": ["Inter"],
-            },
-            fontSize: {
-              "card-header": [
-                "14px",
-                {
-                  lineHeight: "20px",
-                  fontWeight: "500",
-                },
-              ],
-              "button-text": [
-                "14px",
-                {
-                  lineHeight: "20px",
-                  fontWeight: "500",
-                },
-              ],
-              "page-title": [
-                "24px",
-                {
-                  lineHeight: "32px",
-                  letterSpacing: "-0.02em",
-                  fontWeight: "700",
-                },
-              ],
-              metadata: [
-                "12px",
-                {
-                  lineHeight: "16px",
-                  fontWeight: "400",
-                },
-              ],
-              "file-path": [
-                "14px",
-                {
-                  lineHeight: "20px",
-                  fontWeight: "400",
-                },
-              ],
-            },
-          },
-        },
-      };
-    </script>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
   </head>
-  <body class="bg-[#111114] text-on-background min-h-screen antialiased flex flex-col items-center">
-    <main class="w-full max-w-4xl flex flex-col h-full space-y-8 px-4 pt-10 pb-24 md:pb-12">
-      <header class="flex items-end justify-between px-2">
-        <h1 class="text-3xl font-semibold text-zinc-100 tracking-tight">Bercy</h1>
-      </header>
+  <body>
+    <a href="#workspace-heading" class="skip-link visually-hidden">Skip to workspace files</a>
 
-      <section
-        class="bg-zinc-900 border border-zinc-800/50 rounded-2xl overflow-hidden flex flex-col flex-1"
-      >
-        <nav class="flex border-b border-zinc-800/50 bg-zinc-900/50">
-          <button
-            id="tab-unused"
-            class="flex-1 py-4 text-sm font-medium transition-all border-b-2 border-indigo-500 text-zinc-100"
-            onclick="switchTab('unused')"
-          >
-            Unused Files
-            <span class="text-zinc-500 font-normal">(<span id="unused-files-count">0</span>)</span>
-          </button>
-          <button
-            id="tab-ignored"
-            class="flex-1 py-4 text-sm font-medium transition-all border-b-2 border-transparent text-zinc-500 hover:text-zinc-300"
-            onclick="switchTab('ignored')"
-          >
-            Ignored Files
-            <span class="text-zinc-600 font-normal">(<span id="ignored-files-count">0</span>)</span>
-          </button>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="9" y1="15" x2="15" y2="15" />
+            </svg>
+          </span>
+          <h1 class="brand-title">Bercy</h1>
+        </div>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <div class="pill-tablist" role="tablist" aria-label="Workspace file views">
+            <button
+              type="button"
+              id="nav-tab-unused"
+              class="pill-tab"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-unused"
+              tabindex="0"
+              data-tab-target="unused"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" />
+                <polyline points="13 2 13 9 20 9" />
+              </svg>
+              <span>Unused Files</span>
+              <span class="pill-tab-count" id="nav-unused-count">0</span>
+            </button>
+            <button
+              type="button"
+              id="nav-tab-ignored"
+              class="pill-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-ignored"
+              tabindex="-1"
+              data-tab-target="ignored"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94" />
+                <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19" />
+                <line x1="1" y1="1" x2="23" y2="23" />
+              </svg>
+              <span>Ignored Files</span>
+              <span class="pill-tab-count" id="nav-ignored-count">0</span>
+            </button>
+          </div>
         </nav>
 
-        <div
-          class="px-4 py-4 flex items-center justify-between bg-zinc-900/30 border-b border-zinc-800/30 sticky top-0 z-10"
-        >
-          <div class="flex items-center gap-3">
-            <input
-              id="selectAllCheckbox"
-              type="checkbox"
-              class="w-4 h-4 rounded border-zinc-700 bg-zinc-950 text-indigo-500 focus:ring-0 focus:ring-offset-0 cursor-pointer accent-indigo-500"
-              onchange="toggleSelectAll(this)"
-            />
-            <label
-              for="selectAllCheckbox"
-              class="text-xs font-medium text-zinc-400 uppercase tracking-wide cursor-pointer hidden sm:block"
-              >Select All</label
-            >
-            <label
-              for="selectAllCheckbox"
-              class="text-xs font-medium text-zinc-400 uppercase tracking-wide cursor-pointer sm:hidden"
-              >All</label
-            >
-          </div>
+        <div class="topbar-actions">
+          <button
+            type="button"
+            id="rescan-btn"
+            class="icon-circle-btn"
+            aria-label="Rescan workspace"
+            aria-busy="true"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10" />
+              <polyline points="1 20 1 14 7 14" />
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+            </svg>
+          </button>
 
-          <div class="flex items-center gap-2">
-            <button
-              id="bulkIgnoreBtn"
-              onclick="promptBulkIgnore()"
-              class="px-4 py-1.5 text-xs font-medium text-zinc-400 hover:text-zinc-100 bg-zinc-800 border rounded-md transition-colors disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none"
-              disabled
-            >
-              Ignore Selected
-              <span id="ignore-selected-count" class="ml-1">(0)</span>
-            </button>
-            <button
-              id="bulkRestoreBtn"
-              onclick="promptBulkRestore()"
-              disabled
-              class="hidden px-4 py-1.5 text-xs font-medium text-zinc-400 hover:text-zinc-100 bg-zinc-800 border rounded-md transition-colors disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none"
-            >
-              Restore Selected
-              <span id="restore-selected-count" class="ml-1">(0)</span>
-            </button>
-            <button
-              id="bulkDeleteBtn"
-              onclick="promptBulkDelete()"
-              disabled
-              class="px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-red-500/20 text-red-400 bg-red-500/5 hover:bg-red-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none"
-            >
-              Delete Selected <span id="delete-selected-count" class="ml-1">(0)</span>
-            </button>
+          <a
+            href="https://github.com/aftyne/bercy"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-circle-btn"
+            aria-label="View Bercy on GitHub"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+          </a>
+
+          <div class="status-pill" id="status-pill" data-state="scanning">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="status-text">Scanning…</span>
           </div>
         </div>
+      </header>
 
-        <div class="flex-1 overflow-hidden" id="file-list-viewport">
-          <ul id="unused-files-container" class="divide-y divide-zinc-800/40">
-            <!-- Skeletons -->
-            <li
-              class="group flex items-center justify-between px-4 py-4 hover:bg-zinc-800/30 transition-colors animate-pulse loading-skeleton"
-            >
-              <div class="flex items-start gap-4 flex-1">
-                <div class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 flex-shrink-0"></div>
-                <div class="flex flex-col gap-1 w-full max-w-sm">
-                  <div class="h-7 w-full bg-zinc-800 rounded-md"></div>
-                </div>
+      <main id="main-content" class="bento-main">
+        <!-- Slim 2-Card Top Strip -->
+        <div class="bento-strip">
+          <section class="card card-hero" aria-labelledby="hero-unused-title">
+            <div class="card-head">
+              <h2 class="card-title" id="hero-unused-title">Unused Files</h2>
+              <button
+                type="button"
+                id="hero-rescan-btn"
+                class="hero-rescan-btn"
+                aria-label="Rescan workspace for unused files"
+                aria-busy="true"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="23 4 23 10 17 10" />
+                  <polyline points="1 20 1 14 7 14" />
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="hero-main-row">
+              <div class="hero-number-wrap">
+                <p class="hero-kpi" id="hero-unused-count">0</p>
+                <span class="hero-kpi-unit">candidates</span>
               </div>
-              <div class="flex gap-1 opacity-50">
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
+
+              <div class="hero-chips">
+                <span class="hero-chip">Selected: <span id="hero-selected-count">0</span></span>
+                <span class="hero-chip">Ignored: <span id="hero-ignored-count">0</span></span>
               </div>
-            </li>
-            <li
-              class="group flex items-center justify-between px-4 py-4 hover:bg-zinc-800/30 transition-colors animate-pulse loading-skeleton"
-            >
-              <div class="flex items-start gap-4 flex-1">
-                <div class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 flex-shrink-0"></div>
-                <div class="flex flex-col gap-1 w-full max-w-md">
-                  <div class="h-7 w-full bg-zinc-800 rounded-md"></div>
-                </div>
-              </div>
-              <div class="flex gap-1 opacity-50">
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-              </div>
-            </li>
-            <li
-              class="group flex items-center justify-between px-4 py-4 hover:bg-zinc-800/30 transition-colors animate-pulse loading-skeleton"
-            >
-              <div class="flex items-start gap-4 flex-1">
-                <div class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 flex-shrink-0"></div>
-                <div class="flex flex-col gap-1 w-full max-w-xs">
-                  <div class="h-7 w-full bg-zinc-800 rounded-md"></div>
-                </div>
-              </div>
-              <div class="flex gap-1 opacity-50">
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-              </div>
-            </li>
-            <li
-              class="group flex items-center justify-between px-4 py-4 hover:bg-zinc-800/30 transition-colors animate-pulse loading-skeleton"
-            >
-              <div class="flex items-start gap-4 flex-1">
-                <div class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 flex-shrink-0"></div>
-                <div class="flex flex-col gap-1 w-full max-w-md">
-                  <div class="h-7 w-full bg-zinc-800 rounded-md"></div>
-                </div>
-              </div>
-              <div class="flex gap-1 opacity-50">
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-              </div>
-            </li>
-            <li
-              class="group flex items-center justify-between px-4 py-4 hover:bg-zinc-800/30 transition-colors animate-pulse loading-skeleton"
-            >
-              <div class="flex items-start gap-4 flex-1">
-                <div class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 flex-shrink-0"></div>
-                <div class="flex flex-col gap-1 w-full max-w-sm">
-                  <div class="h-7 w-full bg-zinc-800 rounded-md"></div>
-                </div>
-              </div>
-              <div class="flex gap-1 opacity-50">
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-                <div class="w-8 h-8 rounded-md bg-zinc-800"></div>
-              </div>
-            </li>
-          </ul>
-          <ul id="ignored-files-container" class="divide-y divide-zinc-800/40 hidden"></ul>
+            </div>
+          </section>
+
+          <section class="card card-target" aria-labelledby="target-card-title">
+            <div class="card-head">
+              <h2 class="card-title" id="target-card-title">Workspace Target</h2>
+              <span class="target-badge" translate="no">knip</span>
+            </div>
+
+            <div class="target-identity">
+              <div class="skeleton-box skeleton-text" id="meta-skeleton"></div>
+              <p class="target-project" id="meta-project-name" hidden translate="no"></p>
+              <p class="target-framework" id="meta-framework-version" hidden translate="no"></p>
+            </div>
+
+            <div class="target-meta-row">
+              <span id="target-status-text">Scanning workspace…</span>
+              <span class="target-ignore-pill" translate="no">.bercyignore</span>
+            </div>
+          </section>
         </div>
 
-        <!-- Empty State -->
-        <div
-          id="unused-empty-state"
-          class="hidden flex-col items-center justify-center h-64 border-2 border-dashed border-emerald-500/10 rounded-xl m-6"
-        >
-          <p class="text-emerald-400 text-sm font-medium">Workspace is clean</p>
-          <p class="text-zinc-600 text-xs mt-1">No unused files were found in this directory.</p>
-        </div>
-        <div
-          id="ignored-empty-state"
-          class="hidden flex-col items-center justify-center h-64 border-2 border-dashed border-zinc-700/50 rounded-xl m-6"
-        >
-          <p class="text-zinc-400 text-sm font-medium">No ignored files</p>
-          <p class="text-zinc-600 text-xs mt-1">Files you choose to ignore will appear here.</p>
-        </div>
+        <!-- Full-Width Developer Files Workbench -->
+        <section class="card workbench-card" aria-labelledby="workspace-heading">
+          <div class="workbench-header">
+            <div class="workbench-title-group">
+              <h2 class="card-title card-title-strong" id="workspace-heading" tabindex="-1">
+                Unused Files
+              </h2>
+              <span class="range-summary" id="range-summary">Scanning…</span>
+            </div>
 
-        <footer
-          class="px-6 py-3 border-t border-zinc-800/50 bg-zinc-900/50 flex justify-between items-center text-[11px] uppercase tracking-widest text-zinc-600"
-        >
-          <div class="flex items-center gap-2">
-            <div class="size-2 rounded-full bg-yellow-500 shrink-0" id="status-circle"></div>
-            <p class="text-zinc-400" id="status-text">Scanning...</p>
+            <div class="workbench-header-controls">
+              <div class="view-toggle" role="group" aria-label="List layout">
+                <button
+                  type="button"
+                  id="view-flat-btn"
+                  class="view-toggle-btn"
+                  aria-pressed="true"
+                >
+                  Flat
+                </button>
+                <button
+                  type="button"
+                  id="view-grouped-btn"
+                  class="view-toggle-btn"
+                  aria-pressed="false"
+                >
+                  Grouped
+                </button>
+              </div>
+
+              <div class="search-box">
+                <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <label for="file-search" class="visually-hidden">Filter files by path</label>
+                <input
+                  id="file-search"
+                  name="file-search"
+                  type="search"
+                  class="search-input"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="Filter by filename or path…"
+                />
+                <kbd class="search-kbd" id="search-kbd" aria-hidden="true">/</kbd>
+                <button
+                  type="button"
+                  id="clear-search-btn"
+                  class="search-clear-btn"
+                  aria-label="Clear search query"
+                  hidden
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                  </svg>
+                </button>
+              </div>
+            </div>
           </div>
-          <div class="h-4 w-40 bg-zinc-800/50 rounded" id="skeleton-framework-target"></div>
-          <p class="hidden" id="framework-target"></p>
-        </footer>
-      </section>
 
-      <!-- Toast Notification Container -->
-      <div
-        id="toast-container"
-        class="fixed bottom-12 left-1/2 -translate-x-1/2 z-50 transition-all duration-300 opacity-0 pointer-events-none translate-y-4"
-      >
-        <div
-          class="flex items-center gap-3 bg-zinc-800 text-zinc-100 text-sm px-5 py-2.5 rounded-full border border-zinc-700/50"
-        >
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-          <span id="toast-message">Message here</span>
-        </div>
-      </div>
+          <div class="filter-bar" id="filter-bar" hidden>
+            <div
+              class="type-pills"
+              id="type-pills"
+              role="group"
+              aria-label="Filter by file extension"
+            ></div>
 
-      <div class="mt-8 text-center text-zinc-500 text-[11px] uppercase tracking-widest font-medium">
-        &copy; <span id="copyright-year"></span> Aftiyan.
+            <label for="dir-filter-select" class="dir-filter-label" id="dir-filter-wrap">
+              <span>Folder</span>
+              <select id="dir-filter-select" class="dir-filter-select">
+                <option value="">All folders</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="bulk-toolbar">
+            <label for="selectAllCheckbox" class="select-all-label">
+              <input id="selectAllCheckbox" type="checkbox" class="file-checkbox-input" />
+              <span>Select All</span>
+            </label>
+
+            <div class="bulk-actions">
+              <button
+                type="button"
+                id="bulkIgnoreBtn"
+                class="btn btn-secondary"
+                aria-disabled="true"
+              >
+                Ignore Selected (<span id="ignore-selected-count">0</span>)
+              </button>
+              <button
+                type="button"
+                id="bulkRestoreBtn"
+                class="btn btn-restore"
+                aria-disabled="true"
+                hidden
+              >
+                Restore Selected (<span id="restore-selected-count">0</span>)
+              </button>
+              <button
+                type="button"
+                id="bulkDeleteBtn"
+                class="btn btn-danger"
+                aria-disabled="true"
+              >
+                Delete Selected (<span id="delete-selected-count">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <div class="select-scope-banner" id="select-scope-banner" hidden>
+            <span id="select-scope-text"></span>
+            <button type="button" id="select-scope-action" class="scope-action-btn"></button>
+          </div>
+
+          <div id="panel-unused" role="tabpanel" aria-labelledby="nav-tab-unused">
+            <div id="unused-files-container" class="file-list-root">
+              <ul class="file-list loading-skeleton-list" aria-hidden="true">
+                <li class="skeleton-row loading-skeleton">
+                  <div class="skeleton-box skeleton-check"></div>
+                  <div class="skeleton-box skeleton-tile"></div>
+                  <div class="skeleton-box skeleton-line-lg"></div>
+                  <div class="skeleton-actions">
+                    <div class="skeleton-box skeleton-btn"></div>
+                    <div class="skeleton-box skeleton-btn"></div>
+                  </div>
+                </li>
+                <li class="skeleton-row loading-skeleton">
+                  <div class="skeleton-box skeleton-check"></div>
+                  <div class="skeleton-box skeleton-tile"></div>
+                  <div class="skeleton-box skeleton-line-sm"></div>
+                  <div class="skeleton-actions">
+                    <div class="skeleton-box skeleton-btn"></div>
+                    <div class="skeleton-box skeleton-btn"></div>
+                  </div>
+                </li>
+                <li class="skeleton-row loading-skeleton">
+                  <div class="skeleton-box skeleton-check"></div>
+                  <div class="skeleton-box skeleton-tile"></div>
+                  <div class="skeleton-box skeleton-line-lg"></div>
+                  <div class="skeleton-actions">
+                    <div class="skeleton-box skeleton-btn"></div>
+                    <div class="skeleton-box skeleton-btn"></div>
+                  </div>
+                </li>
+                <li class="skeleton-row loading-skeleton">
+                  <div class="skeleton-box skeleton-check"></div>
+                  <div class="skeleton-box skeleton-tile"></div>
+                  <div class="skeleton-box skeleton-line-sm"></div>
+                  <div class="skeleton-actions">
+                    <div class="skeleton-box skeleton-btn"></div>
+                    <div class="skeleton-box skeleton-btn"></div>
+                  </div>
+                </li>
+                <li class="skeleton-row loading-skeleton">
+                  <div class="skeleton-box skeleton-check"></div>
+                  <div class="skeleton-box skeleton-tile"></div>
+                  <div class="skeleton-box skeleton-line-lg"></div>
+                  <div class="skeleton-actions">
+                    <div class="skeleton-box skeleton-btn"></div>
+                    <div class="skeleton-box skeleton-btn"></div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div id="unused-empty-state" class="empty-state" hidden>
+              <p class="empty-state-title is-success">Workspace is clean</p>
+              <p class="empty-state-desc">
+                No unused files were detected in this directory.
+              </p>
+              <button type="button" id="empty-rescan-btn" class="btn btn-secondary">
+                Rescan Workspace
+              </button>
+            </div>
+          </div>
+
+          <div id="panel-ignored" role="tabpanel" aria-labelledby="nav-tab-ignored" hidden>
+            <div id="ignored-files-container" class="file-list-root"></div>
+
+            <div id="ignored-empty-state" class="empty-state" hidden>
+              <p class="empty-state-title">No ignored files</p>
+              <p class="empty-state-desc">
+                Files you exclude from cleanup are saved to .bercyignore and appear here.
+              </p>
+              <button type="button" id="empty-switch-unused-btn" class="btn btn-secondary">
+                Browse Unused Files
+              </button>
+            </div>
+          </div>
+
+          <div id="filtered-empty-state" class="empty-state" hidden>
+            <p class="empty-state-title">No matching files</p>
+            <p class="empty-state-desc">
+              No files in this view match your active search, extension, or folder filter.
+            </p>
+            <button type="button" id="empty-clear-filters-btn" class="btn btn-secondary">
+              Clear All Filters
+            </button>
+          </div>
+
+          <footer class="pagination-footer" id="pagination-footer" hidden>
+            <div class="pagination-meta">
+              <span class="pagination-range" id="pagination-range">Showing 0–0 of 0</span>
+              <label for="page-size-select" class="page-size-label">
+                <span>Rows</span>
+                <select id="page-size-select" class="page-size-select">
+                  <option value="10" selected>10</option>
+                  <option value="25">25</option>
+                  <option value="50">50</option>
+                </select>
+              </label>
+            </div>
+
+            <nav class="pagination-nav" aria-label="File list pagination" id="pagination-nav"></nav>
+          </footer>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>&copy; <span id="copyright-year"></span> Aftiyan</span>
         <a
           href="https://github.com/aftyne/bercy"
           target="_blank"
-          class="hover:text-zinc-300 ml-2 underline underline-offset-2 transition-colors"
+          rel="noopener noreferrer"
+          class="footer-link"
         >
           View on GitHub
         </a>
-      </div>
-    </main>
+      </footer>
+    </div>
 
-    <!-- Confirmation Modal -->
-    <div
+    <!-- Native Modal Confirmation Dialog (no role="dialog" or aria-modal needed) -->
+    <dialog
       id="action-modal"
-      class="fixed inset-0 z-[60] flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300"
+      closedby="any"
+      aria-labelledby="action-modal-title"
+      aria-describedby="action-modal-message"
     >
-      <div class="absolute inset-0 bg-zinc-950/80" id="action-modal-backdrop"></div>
-      <div
-        class="relative bg-zinc-900 border border-zinc-800 rounded-xl p-6 w-full max-w-sm transform scale-95 transition-transform duration-300"
-        id="action-modal-panel"
-      >
-        <div class="flex items-center gap-3 mb-4">
-          <div
-            class="w-10 h-10 rounded-full bg-red-500/10 flex items-center justify-center border border-red-500/20 shrink-0"
-            id="action-modal-icon-bg"
-          >
-            <span class="material-symbols-outlined text-red-400 text-xl" id="action-modal-icon"
-              >warning</span
-            >
-          </div>
-          <h3 class="text-lg font-semibold text-zinc-100" id="action-modal-title"></h3>
+      <form method="dialog" class="modal-surface" id="action-modal-form">
+        <div class="modal-header">
+          <div class="modal-icon" id="action-modal-icon" aria-hidden="true"></div>
+          <h1 class="modal-title" id="action-modal-title">Confirm Action</h1>
         </div>
-        <p class="text-sm text-zinc-400 mb-6" id="action-modal-message"></p>
-        <div class="flex items-center justify-end gap-3">
+        <p class="modal-message" id="action-modal-message"></p>
+        <div class="modal-actions">
           <button
+            type="submit"
+            value="cancel"
             id="action-modal-cancel"
-            onclick="hideModal()"
-            class="px-4 py-2 text-sm font-medium text-zinc-300 hover:text-zinc-100 bg-zinc-800/50 hover:bg-zinc-800 rounded-lg transition-colors border border-transparent hover:border-zinc-700 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:cursor-not-allowed"
+            class="btn btn-secondary"
+            autofocus
           >
             Cancel
           </button>
-          <button id="action-modal-confirm"></button>
+          <button type="submit" value="confirm" id="action-modal-confirm" class="btn btn-danger">
+            Delete
+          </button>
         </div>
-      </div>
-    </div>
-
-    <script>
-      const tabUnused = document.getElementById("tab-unused");
-      const tabIgnored = document.getElementById("tab-ignored");
-      const unusedFilesContainer = document.getElementById("unused-files-container");
-      const ignoredFilesContainer = document.getElementById("ignored-files-container");
-      const skeletons = document.querySelectorAll(".loading-skeleton");
-      const unusedFilesCount = document.getElementById("unused-files-count");
-      const ignoredFilesCount = document.getElementById("ignored-files-count");
-      const unusedEmpty = document.getElementById("unused-empty-state");
-      const ignoredEmpty = document.getElementById("ignored-empty-state");
-      const bulkIgnoreButton = document.getElementById("bulkIgnoreBtn");
-      const bulkIgnoreSelectedCount = document.getElementById("ignore-selected-count");
-      const bulkRestoreButton = document.getElementById("bulkRestoreBtn");
-      const bulkRestoreSelectedCount = document.getElementById("restore-selected-count");
-      const bulkDeleteButton = document.getElementById("bulkDeleteBtn");
-      const bulkDeleteSelectedCount = document.getElementById("delete-selected-count");
-      const statusCircle = document.getElementById("status-circle");
-      const statusText = document.getElementById("status-text");
-      const frameworkTarget = document.getElementById("framework-target");
-      const selectAllCheckbox = document.getElementById("selectAllCheckbox");
-      const actionModalCancel = document.getElementById("action-modal-cancel");
-      const actionModalConfirm = document.getElementById("action-modal-confirm");
-      const toast = document.getElementById("toast-container");
-      const msg = document.getElementById("toast-message");
-
-      let selectedFiles = new Set();
-      let unusedFiles = [];
-      let ignoredFiles = [];
-
-      async function loadProjectMetadata() {
-        try {
-          const res = await fetch("/api/meta");
-          if (!res.ok) return;
-
-          const data = await res.json();
-
-          frameworkTarget.classList.remove("hidden");
-          frameworkTarget.innerText = `Target: ${data.framework} ${data.version}`;
-        } catch (err) {
-          console.error("Failed to load project metadata", err);
-        } finally {
-          document.getElementById("skeleton-framework-target").classList.add("hidden");
-        }
-      }
-
-      function renderUnusedFiles() {
-        unusedFiles.forEach((file) => {
-          const li = document.createElement("li");
-          li.className =
-            "p-item-padding hover:bg-item-hover transition-colors group flex flex-col md:flex-row md:items-center justify-between gap-4";
-          li.innerHTML = `
-              <div class="flex items-start gap-3 w-full md:w-auto overflow-hidden">
-              <input
-                class="mt-1 rounded bg-code-block-bg border-border-subtle focus:ring-0 focus:ring-offset-0 w-4 h-4 cursor-pointer shrink-0 file-checkbox text-indigo-500 accent-indigo-500"
-                value="${file}" onchange="toggleFileSelection('${file}', this.checked)"
-                type="checkbox"
-              />
-              <div class="flex flex-col gap-1 min-w-0 w-full">
-                <div
-                  class="bg-zinc-950/50 border-zinc-800/50 rounded-md px-4 py-1 truncate w-full md:max-w-lg"
-                >
-                  <code class="font-mono text-file-path text-primary break-all"
-                    >${file}</code
-                  >
-                </div>
-              </div>
-            </div>
-            <div
-              class="flex gap-2 shrink-0 justify-end ml-7 md:ml-0"
-            >
-             <button
-                  class="p-2 text-zinc-400 rounded-md hover:bg-zinc-500/15 transition-colors"
-                  title="Ignore file"
-                  onclick="promptIgnoreFile('${file}', this)"
-                >
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.956 9.956 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" /></svg>
-                </button>
-                <button
-                  class="p-2 text-red-400 rounded-md hover:bg-red-500/10 transition-colors"
-                  title="Delete file"
-                  onclick="promptDeleteFile('${file}', this)"
-                >
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
-                </button>
-            </div>
-            `;
-          const sameElement = unusedFilesContainer.querySelector(`input[value="${file}"]`);
-          if (sameElement) sameElement.closest("li").remove();
-
-          unusedFilesContainer.appendChild(li);
-
-          unusedFilesContainer.appendChild(li);
-        });
-      }
-
-      function renderIgnoreFiles() {
-        ignoredFiles.forEach((file) => {
-          const li = document.createElement("li");
-          li.className =
-            "p-item-padding hover:bg-item-hover transition-colors group flex flex-col md:flex-row md:items-center justify-between gap-4";
-          li.innerHTML = `
-              <div class="flex items-start gap-3 w-full md:w-auto overflow-hidden">
-              <input
-                class="mt-1 rounded bg-code-block-bg border-border-subtle focus:ring-0 focus:ring-offset-0 w-4 h-4 cursor-pointer shrink-0 file-checkbox text-indigo-500 accent-indigo-500"
-                value="${file}" onchange="toggleFileSelection('${file}', this.checked)"
-                type="checkbox"
-              />
-              <div class="flex flex-col gap-1 min-w-0 w-full">
-                <div
-                  class="bg-zinc-950/50 border-zinc-800/50 rounded-md px-4 py-1 truncate w-full md:max-w-lg"
-                >
-                  <code class="font-mono text-file-path text-primary break-all"
-                    >${file}</code
-                  >
-                </div>
-              </div>
-            </div>
-            <div
-              class="flex gap-2 shrink-0 justify-end ml-7 md:ml-0"
-            >
-              <button
-                class="p-2 text-emerald-400 hover:bg-emerald-500/10 rounded-md transition-colors"
-                title="Restore file"
-                onclick="promptRestoreFile('${file}', this)"
-              >
-                <span class="material-symbols-outlined text-[18px] leading-none block">settings_backup_restore</span>
-              </button>
-            </div>
-            `;
-
-          const sameElement = ignoredFilesContainer.querySelector(`input[value="${file}"]`);
-          if (sameElement) sameElement.closest("li").remove();
-
-          ignoredFilesContainer.appendChild(li);
-        });
-      }
-
-      async function init() {
-        try {
-          const res = await fetch("/api/knip");
-          const data = await res.json();
-
-          unusedFiles = data.files;
-          ignoredFiles = data.ignored ?? [];
-
-          unusedFilesCount.innerText = unusedFiles.length;
-          ignoredFilesCount.innerText = ignoredFiles.length;
-
-          renderUnusedFiles();
-          renderIgnoreFiles();
-
-          if (typeof updateEmptyStates === "function") {
-            updateEmptyStates();
-          }
-        } catch (err) {
-          console.log(err);
-        } finally {
-          skeletons.forEach((skeleton) => {
-            skeleton.classList.remove("flex");
-            skeleton.classList.add("hidden");
-          });
-
-          statusCircle.classList.remove("bg-yellow-500");
-          statusCircle.classList.add("bg-emerald-500");
-          statusText.innerText = "Ready";
-        }
-      }
-
-      let confirmActionCallback = null;
-
-      document.addEventListener("DOMContentLoaded", () => {
-        const backdrop = document.getElementById("action-modal-backdrop");
-        if (backdrop) backdrop.addEventListener("click", hideModal);
-
-        const confirmBtn = document.getElementById("action-modal-confirm");
-        if (confirmBtn)
-          confirmBtn.addEventListener("click", () => {
-            if (confirmActionCallback) confirmActionCallback();
-          });
-
-        document.getElementById("copyright-year").textContent = new Date().getFullYear();
-      });
-
-      function showModal(title, message, type, onConfirm) {
-        const modal = document.getElementById("action-modal");
-        const panel = document.getElementById("action-modal-panel");
-        const iconBg = document.getElementById("action-modal-icon-bg");
-        const icon = document.getElementById("action-modal-icon");
-        const confirmBtn = document.getElementById("action-modal-confirm");
-
-        document.getElementById("action-modal-title").innerText = title;
-        document.getElementById("action-modal-message").innerText = message;
-        confirmActionCallback = onConfirm;
-
-        iconBg.className =
-          "w-10 h-10 rounded-full flex items-center justify-center border shrink-0 ";
-        confirmBtn.className =
-          "px-4 py-2 text-sm font-medium text-white rounded-lg transition-colors border disabled:border-transparent disabled:cursor-not-allowed ";
-
-        if (type === "delete") {
-          iconBg.className += "bg-red-500/10 border-red-500/20";
-          icon.className = "material-symbols-outlined text-red-400 text-xl";
-          icon.innerText = "warning";
-          confirmBtn.className += "bg-red-500/80 hover:bg-red-500 border-red-600";
-          confirmBtn.innerText = "Delete";
-        } else if (type === "ignore") {
-          iconBg.className += "bg-amber-500/10 border-amber-500/20";
-          icon.className = "material-symbols-outlined text-amber-400 text-xl";
-          icon.innerText = "visibility_off";
-          confirmBtn.className +=
-            "bg-amber-500/80 hover:bg-amber-500 border-amber-600 disabled:text-zinc-500 disabled:bg-amber-800/30";
-          confirmBtn.innerText = "Ignore";
-        } else if (type === "restore") {
-          iconBg.className += "bg-emerald-500/10 border-emerald-500/20";
-          icon.className = "material-symbols-outlined text-emerald-400 text-xl";
-          icon.innerText = "settings_backup_restore";
-          confirmBtn.className += "bg-emerald-500/80 hover:bg-emerald-500 border-emerald-600";
-          confirmBtn.innerText = "Restore";
-        }
-
-        modal.classList.remove("opacity-0", "pointer-events-none");
-        panel.classList.remove("scale-95");
-        panel.classList.add("scale-100");
-      }
-
-      function hideModal() {
-        const modal = document.getElementById("action-modal");
-        const panel = document.getElementById("action-modal-panel");
-
-        modal.classList.add("opacity-0", "pointer-events-none");
-        panel.classList.remove("scale-100");
-        panel.classList.add("scale-95");
-        confirmActionCallback = null;
-      }
-
-      async function restoreFile(filePath, btnElement) {
-        try {
-          const res = await fetch("/api/unignore", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ filePaths: [filePath] }),
-          });
-
-          if (res.ok) {
-            btnElement.closest("li").remove();
-            ignoredFilesCount.innerText = parseInt(ignoredFilesCount.innerText) - 1;
-            unusedFilesCount.innerText = parseInt(unusedFilesCount.innerText) + 1;
-
-            unusedFiles = [...unusedFiles, filePath];
-            ignoredFiles = ignoredFiles.filter((file) => file !== filePath);
-
-            const li = btnElement.closest("li");
-            if (li) li.remove();
-
-            if (toast && msg) {
-              msg.innerText = filePath.split("/").pop() + " restored";
-              toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-4");
-              setTimeout(
-                () => toast.classList.add("opacity-0", "pointer-events-none", "translate-y-4"),
-                3000,
-              );
-            }
-
-            updateEmptyStates();
-          } else {
-            alert("Failed to restore file.");
-          }
-        } catch (err) {
-          alert("Error connecting to server.");
-        } finally {
-          hideModal();
-          selectedFiles.delete(filePath);
-          updateBulkRestoreButton();
-          renderUnusedFiles();
-        }
-
-        updateEmptyStates();
-      }
-
-      async function executeBulkRestore() {
-        if (selectedFiles.size === 0) return;
-
-        const filesArray = Array.from(selectedFiles);
-
-        try {
-          const res = await fetch("/api/unignore", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ filePaths: filesArray }),
-          });
-
-          if (res.ok) {
-            unusedFiles = [...unusedFiles, ...filesArray];
-            ignoredFiles = ignoredFiles.filter((file) => !selectedFiles.has(file));
-
-            selectedFiles.forEach((file) => {
-              const checkbox = document.querySelector(`input[value="${file}"]`);
-              if (checkbox) {
-                const row = checkbox.closest("li");
-                if (row) row.remove();
-              }
-            });
-
-            ignoredFilesCount.innerText = ignoredFiles.length;
-            unusedFilesCount.innerText = unusedFiles.length;
-
-            if (toast && msg) {
-              msg.innerText = selectedFiles.size + " files restored";
-              toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-4");
-              setTimeout(
-                () => toast.classList.add("opacity-0", "pointer-events-none", "translate-y-4"),
-                3000,
-              );
-            }
-
-            selectedFiles.clear();
-            updateSelectAllUI();
-            updateBulkDeleteButton();
-            updateBulkRestoreButton();
-          } else {
-            alert("Failed to ignore some files.");
-          }
-        } catch (err) {
-          alert("Error connecting to server.");
-        } finally {
-          hideModal();
-          renderUnusedFiles();
-        }
-
-        updateEmptyStates();
-      }
-
-      function promptBulkRestore() {
-        let count = typeof selectedFiles !== "undefined" ? selectedFiles.size : 0;
-        showModal(
-          "Restore Selected Files",
-          `Are you sure you want to restore ${count} file${count === 1 ? "" : "s"}? They will be moved back to Unused Files.`,
-          "restore",
-          () => {
-            executeBulkRestore();
-          },
-        );
-      }
-
-      function promptRestoreFile(file, btn) {
-        showModal(
-          "Restore File",
-          `Are you sure you want to restore "${file.split("/").pop()}"? It will be moved back to Unused Files.`,
-          "restore",
-          () => {
-            restoreFile(file, btn);
-          },
-        );
-      }
-
-      async function deleteFile(filePath, btnElement) {
-        try {
-          const res = await fetch("/api/knip", {
-            method: "DELETE",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ filePath }),
-          });
-
-          if (res.ok) {
-            btnElement.closest("li").remove();
-            unusedFilesCount.innerText = parseInt(unusedFilesCount.innerText) - 1;
-
-            const li = btnElement.closest("li");
-            if (li) li.remove();
-
-            unusedFiles = unusedFiles.filter((file) => file !== filePath);
-
-            if (toast && msg) {
-              msg.innerText = filePath.split("/").pop() + " deleted";
-              toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-4");
-              setTimeout(
-                () => toast.classList.add("opacity-0", "pointer-events-none", "translate-y-4"),
-                3000,
-              );
-            }
-          } else {
-            alert("Failed to delete file.");
-          }
-        } catch (err) {
-          alert("Error connecting to server.");
-        } finally {
-          hideModal();
-
-          selectedFiles.delete(filePath);
-          updateBulkDeleteButton();
-          updateBulkIgnoreButton();
-        }
-
-        updateEmptyStates();
-      }
-
-      function promptDeleteFile(file, btn) {
-        showModal(
-          "Delete File",
-          `Are you sure you want to delete "${file.split("/").pop()}"? This action cannot be undone.`,
-          "delete",
-          () => {
-            deleteFile(file, btn);
-          },
-        );
-      }
-
-      function toggleFileSelection(filePath, isChecked) {
-        const tabUnusedActive = document
-          .getElementById("tab-unused")
-          .classList.contains("border-indigo-500");
-
-        if (isChecked) {
-          selectedFiles.add(filePath);
-        } else {
-          selectedFiles.delete(filePath);
-        }
-
-        updateSelectAllUI();
-
-        if (tabUnusedActive) {
-          updateBulkIgnoreButton();
-          updateBulkDeleteButton();
-        } else {
-          updateBulkRestoreButton();
-        }
-      }
-
-      function toggleSelectAll(masterCheckbox) {
-        const tabUnusedActive = document
-          .getElementById("tab-unused")
-          .classList.contains("border-indigo-500");
-        const containerId = tabUnusedActive ? "unused-files-container" : "ignored-files-container";
-        const checkboxes = document.querySelectorAll(`#${containerId} .file-checkbox`);
-        checkboxes.forEach((cb) => {
-          cb.checked = masterCheckbox.checked;
-          if (masterCheckbox.checked) {
-            selectedFiles.add(cb.value);
-          } else {
-            selectedFiles.delete(cb.value);
-          }
-        });
-
-        if (tabUnusedActive) {
-          updateBulkIgnoreButton();
-          updateBulkDeleteButton();
-        } else {
-          updateBulkRestoreButton();
-        }
-      }
-
-      function updateSelectAllUI() {
-        const tabUnusedActive = document
-          .getElementById("tab-unused")
-          .classList.contains("border-indigo-500");
-        const masterCheckbox = document.getElementById("selectAllCheckbox");
-        if (!masterCheckbox) return;
-
-        if (tabUnusedActive) {
-          masterCheckbox.checked =
-            unusedFiles.length > 0 && selectedFiles.size === unusedFiles.length;
-        } else {
-          masterCheckbox.checked =
-            ignoredFiles.length > 0 && selectedFiles.size === ignoredFiles.length;
-        }
-      }
-
-      function updateBulkDeleteButton() {
-        if (!bulkDeleteButton) return;
-
-        if (selectedFiles.size > 0) {
-          bulkDeleteButton.disabled = false;
-          bulkDeleteSelectedCount.innerText = `(${selectedFiles.size})`;
-          bulkDeleteButton.className =
-            "px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-red-500/20 text-red-400 bg-red-500/5 hover:bg-red-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none";
-        } else {
-          bulkDeleteButton.disabled = true;
-          bulkDeleteSelectedCount.innerText = `(${selectedFiles.size})`;
-          bulkDeleteButton.className =
-            "px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-red-500/20 text-red-400 bg-red-500/5 hover:bg-red-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none";
-        }
-      }
-
-      function updateBulkIgnoreButton() {
-        if (!bulkIgnoreButton) return;
-
-        if (selectedFiles.size > 0) {
-          bulkIgnoreButton.disabled = false;
-          bulkIgnoreSelectedCount.innerText = `(${selectedFiles.size})`;
-          bulkIgnoreButton.className =
-            "px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-zinc-500/20 text-zinc-400 bg-zinc-500/5 hover:bg-zinc-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none";
-        } else {
-          bulkIgnoreButton.disabled = true;
-          bulkIgnoreSelectedCount.innerText = `(${selectedFiles.size})`;
-          bulkIgnoreButton.className =
-            "px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-red-500/20 text-red-400 bg-red-500/5 hover:bg-red-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none";
-        }
-      }
-
-      function updateBulkRestoreButton() {
-        if (!bulkRestoreButton) return;
-
-        if (selectedFiles.size > 0) {
-          bulkRestoreButton.disabled = false;
-          bulkRestoreSelectedCount.innerText = `(${selectedFiles.size})`;
-          bulkRestoreButton.className =
-            "px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-zinc-500/20 text-zinc-400 bg-zinc-500/5 hover:bg-zinc-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none";
-        } else {
-          bulkRestoreButton.disabled = true;
-          bulkRestoreSelectedCount.innerText = `(${selectedFiles.size})`;
-          bulkRestoreButton.className =
-            "px-4 py-1.5 text-xs font-medium rounded-md transition-all border border-red-500/20 text-red-400 bg-red-500/5 hover:bg-red-500/15 disabled:text-zinc-500 disabled:bg-zinc-800/30 disabled:border-transparent disabled:pointer-events-none";
-        }
-      }
-
-      function promptBulkDelete() {
-        let count = typeof selectedFiles !== "undefined" ? selectedFiles.size : 0;
-        showModal(
-          "Delete Selected Files",
-          `Are you sure you want to delete ${count} file${count === 1 ? "" : "s"}? This action cannot be undone.`,
-          "delete",
-          () => {
-            executeBulkDelete();
-          },
-        );
-      }
-
-      async function executeBulkDelete() {
-        if (selectedFiles.size === 0) return;
-
-        const filesArray = Array.from(selectedFiles);
-
-        try {
-          const res = await fetch("/api/knip", {
-            method: "DELETE",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ filePaths: filesArray }),
-          });
-
-          if (res.ok) {
-            unusedFiles = unusedFiles.filter((file) => !selectedFiles.has(file));
-
-            selectedFiles.forEach((file) => {
-              const checkbox = document.querySelector(`input[value="${file}"]`);
-              if (checkbox) {
-                const row = checkbox.closest("li");
-                if (row) row.remove();
-              }
-            });
-
-            if (unusedFilesCount) {
-              unusedFilesCount.innerText = unusedFiles.length;
-            }
-
-            if (toast && msg) {
-              msg.innerText = selectedFiles.size + " files deleted";
-              toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-4");
-              setTimeout(
-                () => toast.classList.add("opacity-0", "pointer-events-none", "translate-y-4"),
-                3000,
-              );
-            }
-
-            selectedFiles.clear();
-            updateSelectAllUI();
-            updateBulkDeleteButton();
-          } else {
-            alert("Failed to delete some files.");
-          }
-        } catch (err) {
-          alert("Error connecting to server.");
-        } finally {
-          hideModal();
-        }
-
-        updateEmptyStates();
-      }
-
-      async function ignoreFile(filePath, btnElement) {
-        try {
-          const res = await fetch("/api/ignore", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ filePaths: [filePath] }),
-          });
-
-          if (res.ok) {
-            btnElement.closest("li").remove();
-            unusedFilesCount.innerText = parseInt(unusedFilesCount.innerText) - 1;
-            ignoredFilesCount.innerText = parseInt(ignoredFilesCount.innerText) + 1;
-
-            ignoredFiles = [...ignoredFiles, filePath];
-            unusedFiles = unusedFiles.filter((file) => file !== filePath);
-
-            const li = btnElement.closest("li");
-            if (li) li.remove();
-
-            if (toast && msg) {
-              msg.innerText = filePath.split("/").pop() + " ignored";
-              toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-4");
-              setTimeout(
-                () => toast.classList.add("opacity-0", "pointer-events-none", "translate-y-4"),
-                3000,
-              );
-            }
-          } else {
-            alert("Failed to ignore file.");
-          }
-        } catch (err) {
-          alert("Error connecting to server.");
-        } finally {
-          hideModal();
-          selectedFiles.delete(filePath);
-          updateBulkIgnoreButton();
-          updateBulkDeleteButton();
-          renderIgnoreFiles();
-        }
-
-        updateEmptyStates();
-      }
-
-      function promptIgnoreFile(file, btn) {
-        showModal(
-          "Ignore File",
-          `Are you sure you want to ignore "${file.split("/").pop()}"?`,
-          "ignore",
-          () => {
-            ignoreFile(file, btn);
-          },
-        );
-      }
-
-      async function executeBulkIgnore() {
-        if (selectedFiles.size === 0) return;
-
-        const filesArray = Array.from(selectedFiles);
-
-        try {
-          const res = await fetch("/api/ignore", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ filePaths: filesArray }),
-          });
-
-          if (res.ok) {
-            ignoredFiles = [...ignoredFiles, ...filesArray];
-            unusedFiles = unusedFiles.filter((file) => !selectedFiles.has(file));
-
-            selectedFiles.forEach((file) => {
-              const checkbox = document.querySelector(`input[value="${file}"]`);
-              if (checkbox) {
-                const row = checkbox.closest("li");
-                if (row) row.remove();
-              }
-            });
-
-            ignoredFilesCount.innerText = ignoredFiles.length;
-            unusedFilesCount.innerText = unusedFiles.length;
-
-            if (toast && msg) {
-              msg.innerText = selectedFiles.size + " files ignored";
-              toast.classList.remove("opacity-0", "pointer-events-none", "translate-y-4");
-              setTimeout(
-                () => toast.classList.add("opacity-0", "pointer-events-none", "translate-y-4"),
-                3000,
-              );
-            }
-
-            selectedFiles.clear();
-            updateSelectAllUI();
-            updateBulkDeleteButton();
-            updateBulkIgnoreButton();
-          } else {
-            alert("Failed to ignore some files.");
-          }
-        } catch (err) {
-          alert("Error connecting to server.");
-        } finally {
-          hideModal();
-          renderIgnoreFiles();
-        }
-
-        updateEmptyStates();
-      }
-
-      function promptBulkIgnore() {
-        let count = typeof selectedFiles !== "undefined" ? selectedFiles.size : 0;
-        showModal(
-          "Ignore Selected Files",
-          `Are you sure you want to ignore ${count} file${count === 1 ? "" : "s"}? They will be moved to the Ignored Files list.`,
-          "ignore",
-          () => {
-            executeBulkIgnore();
-          },
-        );
-      }
-
-      function updateEmptyStates() {
-        const tabUnusedActive = document
-          .getElementById("tab-unused")
-          .classList.contains("border-indigo-500");
-
-        if (tabUnusedActive) {
-          ignoredEmpty.classList.add("hidden");
-          if (unusedFiles.length === 0) {
-            unusedEmpty.classList.remove("hidden");
-            unusedEmpty.classList.add("flex");
-            unusedFilesContainer.classList.add("hidden");
-          } else {
-            unusedEmpty.classList.add("hidden");
-            unusedEmpty.classList.remove("flex");
-            unusedFilesContainer.classList.remove("hidden");
-          }
-        } else {
-          unusedEmpty.classList.add("hidden");
-          if (ignoredFiles.length === 0) {
-            ignoredEmpty.classList.remove("hidden");
-            ignoredEmpty.classList.add("flex");
-            ignoredFilesContainer.classList.add("hidden");
-          } else {
-            ignoredEmpty.classList.add("hidden");
-            ignoredEmpty.classList.remove("flex");
-            ignoredFilesContainer.classList.remove("hidden");
-          }
-        }
-      }
-
-      function switchTab(tabId) {
-        const activeClasses = ["border-indigo-500", "text-zinc-100"];
-        const inactiveClasses = ["border-transparent", "text-zinc-500", "hover:text-zinc-300"];
-
-        // Reset selections when switching tabs
-        if (selectAllCheckbox) selectAllCheckbox.checked = false;
-        selectedFiles.clear();
-
-        document.querySelectorAll(".file-checkbox").forEach((cb) => (cb.checked = false));
-        if (
-          typeof updateBulkDeleteButton === "function" &&
-          typeof updateBulkIgnoreButton === "function" &&
-          typeof updateBulkRestoreButton === "function"
-        ) {
-          updateBulkIgnoreButton();
-          updateBulkDeleteButton();
-          updateBulkRestoreButton();
-        }
-
-        if (tabId === "unused") {
-          tabUnused.classList.remove(...inactiveClasses);
-          tabUnused.classList.add(...activeClasses);
-
-          tabIgnored.classList.remove(...activeClasses);
-          tabIgnored.classList.add(...inactiveClasses);
-
-          if (unusedFilesContainer) unusedFilesContainer.classList.remove("hidden");
-          if (ignoredFilesContainer) ignoredFilesContainer.classList.add("hidden");
-
-          bulkRestoreButton.classList.add("hidden");
-          bulkIgnoreButton.classList.remove("hidden");
-          bulkDeleteButton.classList.remove("hidden");
-        } else {
-          tabIgnored.classList.remove(...inactiveClasses);
-          tabIgnored.classList.add(...activeClasses);
-
-          tabUnused.classList.remove(...activeClasses);
-          tabUnused.classList.add(...inactiveClasses);
-
-          if (ignoredFilesContainer) ignoredFilesContainer.classList.remove("hidden");
-          if (unusedFilesContainer) unusedFilesContainer.classList.add("hidden");
-
-          bulkIgnoreButton.classList.add("hidden");
-          bulkDeleteButton.classList.add("hidden");
-          bulkRestoreButton.classList.remove("hidden");
-        }
-
-        updateEmptyStates();
-      }
-      
-      loadProjectMetadata();
-      init();
-    </script>
+      </form>
+    </dialog>
+
+    <!-- Accessible Notification Region (Popover API + Screen Reader Live Region Fallbacks) -->
+    <div role="region" aria-label="Notifications" id="toast-region" class="toast-region"></div>
+    <p class="visually-hidden">Screen reader announcements</p>
+    <div id="sr-polite-announcer" class="visually-hidden" aria-live="polite"></div>
+    <div id="sr-assertive-announcer" class="visually-hidden" aria-live="assertive"></div>
   </body>
 </html>
